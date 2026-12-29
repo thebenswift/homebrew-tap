@@ -1,17 +1,17 @@
 class Elsewhere < Formula
   desc "Animated postcards for your terminal"
   homepage "https://github.com/thebenswift/ElsewhereCLI"
-  version "0.1.0"
+  version "0.1.1"
   depends_on :macos
 
   on_arm do
-    url "https://github.com/thebenswift/ElsewhereCLI/releases/download/v0.1.0/elsewhere-aarch64-apple-darwin.tar.gz"
-    sha256 "0b1bd298db7da327c4aa231f26c110bd13f13b6a7a07fb054b88423800e728f8"
+    url "https://github.com/thebenswift/ElsewhereCLI/releases/download/v0.1.1/elsewhere-aarch64-apple-darwin.tar.gz"
+    sha256 "23827413067e0aadad86084d2da9dfa50862065b4427f1d6af1481f2cb24804e"
   end
 
   on_intel do
-    url "https://github.com/thebenswift/ElsewhereCLI/releases/download/v0.1.0/elsewhere-x86_64-apple-darwin.tar.gz"
-    sha256 "6acad0eec0cdf9ae13a01bfb39a498d58f0bd5c92f0a5cb8aae7177e87fe411e"
+    url "https://github.com/thebenswift/ElsewhereCLI/releases/download/v0.1.1/elsewhere-x86_64-apple-darwin.tar.gz"
+    sha256 "c852f61355d3b4be45b4af32c54e36c49efe61ca7b384bd0fab7f143e7315a5e"
   end
 
   def install
